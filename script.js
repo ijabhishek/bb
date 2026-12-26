@@ -125,7 +125,7 @@ addEventListener('pointerdown', e => burst(e.clientX, e.clientY, 18));
 setInterval(() => {
   const h = document.createElement('span');
   h.className = 'float-heart';
-  h.textContent = current === 4 ? '🎈' : ['💖', '✨', '🌸' '🌻'][Math.floor(rand(4))];
+  h.textContent = current === 4 ? '🎈' : ['💖', '✨', '🌸' , '🌻'][Math.floor(rand(4))];
   h.style.cssText = `left:${rand(90)}%;font-size:${current === 4 ? 36 + rand(20) : 14 + rand(14)}px`;
   document.body.append(h);
   setTimeout(() => h.remove(), 6000);
