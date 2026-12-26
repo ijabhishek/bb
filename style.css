@@ -1,0 +1,57 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Quicksand,sans-serif;color:#fff;background:#0d1b4c;height:100vh;overflow:hidden}
+.page{position:fixed;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;gap:16px;padding:max(24px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom));overflow-y:auto;text-align:center;opacity:0;visibility:hidden;transform:scale(1.08);transition:.9s;background:var(--bg)}
+.page.on{opacity:1;visibility:visible;transform:none}
+.page>:first-child{margin-top:auto}
+.page>:last-child{margin-bottom:auto}
+.page>*{position:relative;z-index:1;flex-shrink:0}
+[data-bg=night]{--bg:linear-gradient(#0d1b4ce6,#3a2d7de6)}
+[data-bg=dawn]{--bg:linear-gradient(#5b4b9a,#d6567a 60%,#e8895a)}
+[data-bg=rose]{--bg:linear-gradient(#6a4c93,#c9598a)}
+[data-bg=space]{--bg:radial-gradient(circle at 50% 35%,#3c2a75d9,#050316e6 75%)}
+[data-bg=party]{--bg:linear-gradient(#14072ee0,#5a1650e0)}
+h1,h2{font-family:'Dancing Script',cursive;line-height:1.15;text-shadow:0 0 18px #ffb3d1}
+h1{font-size:clamp(2.4rem,9vw,4.2rem)}
+h2{font-size:clamp(2rem,8vw,3.4rem)}
+p{max-width:30ch;font-size:1.15rem;line-height:1.6;text-shadow:0 1px 4px #0006}
+button{font:700 1.05rem Quicksand,sans-serif;color:#6a1b4d;background:#fff;border:0;border-radius:40px;padding:14px 30px;cursor:pointer;box-shadow:0 0 22px #ffc8ddaa}
+button:focus-visible{outline:3px solid #ffd60a;outline-offset:3px}
+.art{width:min(250px,62vw,34vh);overflow:visible}
+.glow{filter:drop-shadow(0 0 22px #fff8)}
+.float{animation:float 4s ease-in-out infinite}
+.twinkle{animation:twinkle 1.4s ease-in-out infinite alternate}
+.spin,.orbit{transform-origin:100px 100px;animation:spin 18s linear infinite}
+.orbit{transform-origin:110px 110px;animation-duration:7s}
+.orbit.slow{animation-duration:14s}
+.wing{transform-origin:100px 105px;animation:flap 1.6s ease-in-out infinite alternate}
+.wing.r{animation-name:flapR}
+#garden{display:flex;justify-content:center;align-items:flex-end;width:100%}
+.flower{width:min(64px,17vw);height:auto;animation:grow 1.6s both;transform-origin:bottom}
+.frame{width:min(92vw,520px);padding:6px;border-radius:20px;background:linear-gradient(120deg,#ffd60a,#ff8fab,#c77dff,#8ecae6);box-shadow:0 0 30px #ffc8dd99}
+.frame video{display:block;width:100%;height:auto;max-height:55vh;object-fit:contain;border-radius:15px;background:#000}
+#sky{position:fixed;inset:0;z-index:2;pointer-events:none}
+#sky i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;animation:twinkle 2s infinite alternate}
+.float-heart{position:fixed;bottom:-40px;z-index:3;pointer-events:none;animation:rise 6s linear forwards}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes twinkle{from{opacity:.25}to{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flap{to{transform:rotate(12deg)}}
+@keyframes flapR{to{transform:rotate(-12deg)}}
+@keyframes grow{from{transform:scale(0)}}
+@keyframes rise{to{transform:translateY(-115vh) rotate(30deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){.page *,#sky i{animation:none!important}.page{transition:none;transform:none}}
+#sky::after{content:'';position:absolute;top:8%;left:100%;width:110px;height:2px;background:linear-gradient(90deg,#fff,transparent);animation:shoot 5s linear infinite}
+@keyframes shoot{0%{transform:translate(0,0) rotate(-30deg)}30%,100%{transform:translate(-150vw,85vw) rotate(-30deg)}}
+button:not(.reveal){animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.07);box-shadow:0 0 36px #fff}}
+@media(orientation:landscape) and (max-height:500px){.art{width:40vh}.frame{width:min(70vw,90vh)}}
+.art.moon{width:min(190px,48vw,24vh);filter:drop-shadow(0 0 18px #fff6c2) drop-shadow(0 0 45px #ffe27a)}
+.wakemoon{transition:filter 1.5s}
+.wakemoon{filter:drop-shadow(0 0 25px #ffe27a) drop-shadow(0 0 60px #fff6c2)}
+.asleep .wakemoon{filter:brightness(.55)}
+.smile,.sleepy{transition:opacity 1s}
+.sleepy,.asleep .smile{opacity:0}
+.asleep .sleepy{opacity:1}
+.asleep button:not(.wake),.page:not(.asleep) .wake{display:none}
+button.wake{background:linear-gradient(90deg,#ffe27a,#ffc8dd);box-shadow:0 0 30px #ffe27a}

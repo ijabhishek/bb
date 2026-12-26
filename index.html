@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky"></div>
+
+<!-- 1: Moon and stars -->
+<section class="page on asleep" data-bg="night">
+  <svg viewBox="0 0 200 200" class="art float wakemoon">
+    <circle cx="100" cy="100" r="80" fill="#fff3b0" opacity=".15"/>
+    <path d="M128 35a70 70 0 1 0 35 105A58 58 0 0 1 128 35z" fill="#ffe27a"/>
+    <path d="M58 100q9 8 18 0M95 112q7 6 14 0" stroke="#7a5200" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path class="smile" d="M70 130q15 18 31 3" stroke="#7a5200" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path class="sleepy" d="M80 137h12" stroke="#7a5200" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="57" cy="119" r="8" fill="#ff8fab" opacity=".7"/>
+    <text x="150" y="70" font-size="30" fill="#fff" class="twinkle">★</text>
+  </svg>
+  <button class="wake">✨ Tap to wake the moon ✨</button>
+  <h1>Hey <span class="name"></span></h1>
+  <p>The moon stayed up tonight just to be the first to smile at you.</p>
+  <div class="frame"><video autoplay loop muted playsinline preload="auto"><source src="video1.webm" type="video/webm"><source src="video1.mp4" type="video/mp4"></video></div>
+  <button>Open your surprise</button>
+</section>
+
+<!-- 2: Sun and flowers -->
+<section class="page" data-bg="dawn">
+  <svg viewBox="0 0 200 200" class="art">
+    <g class="spin" stroke="#ffb703" stroke-width="7" stroke-linecap="round">
+      <path d="M100 8v24M100 168v24M8 100h24M168 100h24M35 35l17 17M148 148l17 17M35 165l17-17M148 52l17-17"/>
+    </g>
+    <circle cx="100" cy="100" r="55" fill="#ffd60a"/>
+    <path d="M72 90q9-11 18 0M110 90q9-11 18 0M76 114q24 26 48 0" stroke="#6b3e00" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="68" cy="112" r="9" fill="#ff758f" opacity=".7"/><circle cx="132" cy="112" r="9" fill="#ff758f" opacity=".7"/>
+  </svg>
+  <h2>You are sunshine</h2>
+  <p>Some people light up a room. You make the whole day forget it was ordinary.</p>
+  <div id="garden"></div>
+  <div class="frame"><video autoplay loop muted playsinline preload="auto"><source src="video2.webm" type="video/webm"><source src="video2.mp4" type="video/mp4"></video></div>
+  <button>There’s more</button>
+</section>
+
+<!-- 3: Angel and light -->
+<section class="page" data-bg="rose">
+  <svg viewBox="0 0 200 200" class="art float glow">
+    <ellipse cx="100" cy="30" rx="28" ry="8" fill="none" stroke="#ffd60a" stroke-width="5"/>
+    <g fill="#fff"><path class="wing l" d="M85 105C40 50 5 70 15 105c5 25 40 35 70 20z"/><path class="wing r" d="M115 105c45-55 80-35 70 0-5 25-40 35-70 20z"/></g>
+    <path d="M100 90L60 185q40 15 80 0z" fill="#ffc8dd"/>
+    <circle cx="100" cy="68" r="28" fill="#ffd7ba"/>
+    <path d="M72 68q0-32 28-32t28 32q-20-4-28-18-8 16-28 18z" fill="#8a4b2d"/>
+    <path d="M86 70q5-6 10 0M104 70q5-6 10 0M91 81q9 9 18 0" stroke="#5a2d14" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="83" cy="80" r="5" fill="#ff758f" opacity=".6"/><circle cx="117" cy="80" r="5" fill="#ff758f" opacity=".6"/>
+  </svg>
+  <h2>A little angel told me</h2>
+  <p>Your smile is the kind of light people remember long after the moment has passed.</p>
+  <p class="secret" hidden>Yes, that one. The one you’re trying to hide right now. 🌸</p>
+  <div class="frame"><video autoplay loop muted playsinline preload="auto"><source src="video3.webm" type="video/webm"><source src="video3.mp4" type="video/mp4"></video></div>
+  <button class="reveal">Tap if you’re smiling</button>
+  <button>Keep going</button>
+</section>
+
+<!-- 4: Universe -->
+<section class="page" data-bg="space">
+  <svg viewBox="0 0 220 220" class="art">
+    <circle cx="110" cy="110" r="34" fill="#ff8fab"/>
+    <text x="110" y="122" font-size="32" text-anchor="middle" fill="#fff">♥</text>
+    <g fill="none" stroke="#ffffff55"><circle cx="110" cy="110" r="65"/><circle cx="110" cy="110" r="98"/></g>
+    <g class="orbit"><circle cx="175" cy="110" r="11" fill="#8ecae6"/></g>
+    <g class="orbit slow"><circle cx="12" cy="110" r="15" fill="#ffd166"/><ellipse cx="12" cy="110" rx="24" ry="6" fill="none" stroke="#fff" stroke-width="2"/></g>
+  </svg>
+  <h2>In this whole universe</h2>
+  <p>Billions of stars, countless galaxies, and still there is only one you.</p>
+  <div class="frame"><video autoplay loop muted playsinline preload="auto"><source src="video4.webm" type="video/webm"><source src="video4.mp4" type="video/mp4"></video></div>
+  <button>One last thing</button>
+</section>
+
+<!-- 5: Fireworks and cake -->
+<section class="page" data-bg="party">
+  <svg viewBox="0 0 200 200" class="art moon float" role="img" aria-label="Bright full moon">
+    <defs><radialGradient id="moonlight" cx="40%" cy="35%"><stop offset="0" stop-color="#fff"/><stop offset=".65" stop-color="#fff6c2"/><stop offset="1" stop-color="#ffe27a"/></radialGradient></defs>
+    <circle class="twinkle" cx="100" cy="100" r="98" fill="#fff3b0" opacity=".18"/>
+    <circle cx="100" cy="100" r="72" fill="url(#moonlight)"/>
+    <g fill="#e8c96a" opacity=".35"><circle cx="72" cy="78" r="14"/><circle cx="128" cy="112" r="18"/><circle cx="90" cy="140" r="9"/><circle cx="125" cy="65" r="7"/></g>
+  </svg>
+  <h1>Happy 25th Birthday <span class="name"></span></h1>
+  <svg viewBox="0 0 200 180" class="art">
+    <g class="twinkle" fill="#ffb703"><ellipse cx="70" cy="42" rx="7" ry="12"/><ellipse cx="100" cy="34" rx="7" ry="12"/><ellipse cx="130" cy="42" rx="7" ry="12"/></g>
+    <path d="M70 55v30M100 47v38M130 55v30" stroke="#fff" stroke-width="7"/>
+    <rect x="45" y="82" width="110" height="42" rx="10" fill="#ff8fab"/>
+    <rect x="25" y="120" width="150" height="48" rx="10" fill="#ffc8dd"/>
+    <path d="M25 132q15 18 30 0t30 0 30 0 30 0 30 0" stroke="#fff" stroke-width="7" fill="none"/>
+  </svg>
+  <p>May your year bloom gently, shine brightly and give you a hundred reasons to laugh. Make a wish. ✨</p>
+  <button class="again">See it again</button>
+</section>
+
+<canvas id="fx"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
