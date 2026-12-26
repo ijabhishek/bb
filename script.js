@@ -1,5 +1,5 @@
 // ===== EDIT THESE =====
-const HER_NAME = "";   // e.g. "Priya"
+const HER_NAME = "BIPASHA";  
 const MUSIC = ["music1.mp3", "music2.mp3", "music3.mp3", "music4.mp3", "music5.mp3"]; // one per page
 // ======================
 
@@ -84,7 +84,7 @@ function heart(delay) {
   setTimeout(() => {
     const h = document.createElement('span');
     h.className = 'float-heart';
-    h.textContent = ['💖', '🌸', '✨'][Math.floor(rand(3))];
+    h.textContent = ['💖', '🌸', '✨', '🌻'][Math.floor(rand(4))];
     h.style.cssText = `left:${rand(95)}%;font-size:${18 + rand(18)}px`;
     document.body.append(h);
     setTimeout(() => h.remove(), 6000);
@@ -125,7 +125,7 @@ addEventListener('pointerdown', e => burst(e.clientX, e.clientY, 18));
 setInterval(() => {
   const h = document.createElement('span');
   h.className = 'float-heart';
-  h.textContent = current === 4 ? '🎈' : ['💖', '✨', '🌸'][Math.floor(rand(3))];
+  h.textContent = current === 4 ? '🎈' : ['💖', '✨', '🌸' '🌻'][Math.floor(rand(4))];
   h.style.cssText = `left:${rand(90)}%;font-size:${current === 4 ? 36 + rand(20) : 14 + rand(14)}px`;
   document.body.append(h);
   setTimeout(() => h.remove(), 6000);
